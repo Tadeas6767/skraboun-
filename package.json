@@ -3,6 +3,20 @@
   "version": "1.0.0",
   "description": "Škrab simulátor - 3D Cookie Clicker style game",
   "main": "electron/main.cjs",
+  "build": {
+    "appId": "com.skrabsimulator.app",
+    "productName": "Škrab simulátor",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  },
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
